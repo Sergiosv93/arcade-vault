@@ -16,15 +16,9 @@ Spec Driven Design: features go through the `/spec` skill, then `/spec-impl`, fo
 
 If those skills are missing, ask the user to install them: `npx skills@latest add Klerith/fernando-skills`
 
-## Commands
+## Skills
 
-```bash
-npm run dev         # dev server, http://localhost:3000
-npm run build       # production build
-npm run start       # serve the production build
-npm run lint        # ESLint (flat config, next core-web-vitals + typescript)
-npx tsc --noEmit    # typecheck; no npm script for it
-```
+Usa siempre /frontend-design para diseñar la interfaz de usuario.
 
 No test runner is configured.
 
